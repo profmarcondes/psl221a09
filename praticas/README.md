@@ -24,9 +24,9 @@
 
 [Laboratório 12: Rede e Servidores Concorrentes](./lab12)
 
-<!--
-[Laboratório 13: ](./lab13)
+[Laboratório 13: Ambiente Gráfico e GTK4](./lab13)
 
+<!--
 [Laboratório 14: ](./lab14)
 
 [Laboratório 15: ](./lab15)
