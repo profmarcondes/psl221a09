@@ -1,0 +1,13 @@
+# Unit de usuario do daemon. O "make install" troca @BINDIR@ pelo caminho
+# real e copia o resultado para ~/.config/systemd/user/projetod.service.
+# TODO: troque "projeto" pelo nome do seu sistema.
+
+[Unit]
+Description=Daemon do projeto de PSL221A09
+
+[Service]
+ExecStart=@BINDIR@/projetod
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
